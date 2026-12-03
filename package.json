@@ -1,0 +1,17 @@
+{
+  "name": "swrehearse",
+  "version": "0.1.0",
+  "description": "A pure-logic Service Worker lifecycle simulator: rehearse install/waiting/activate/fetch/update/redundant state machines in plain Node with a scripted timeline. Zero dependencies.",
+  "license": "MIT",
+  "type": "module",
+  "main": "src/index.js",
+  "exports": {
+    ".": "./src/index.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "test": "node --test"
+  }
+}
